@@ -20,6 +20,14 @@
       "destination": "/resume.html"
     },
     {
+      "source": "/uniora",
+      "destination": "/uniora/index.html"
+    },
+    {
+      "source": "/uniora/",
+      "destination": "/uniora/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
